@@ -1,0 +1,58 @@
+{
+  "2506.11164v3": {
+    "title": "Synthetic Geology: Structural Geology Meets Deep Learning",
+    "authors": [
+      "Simon Ghyselincks",
+      "Valeriia Okhmak",
+      "Stefano Zampini",
+      "George Turkiyyah",
+      "David Keyes",
+      "Eldad Haber"
+    ],
+    "summary": "Reconstructing the structural geology and mineral composition of the first few kilometers of the Earth's subsurface from sparse or indirect surface observations remains a long-standing challenge with critical applications in mineral exploration, geohazard assessment, and geotechnical engineering. This inherently ill-posed problem is often addressed by classical geophysical inversion methods, which typically yield a single maximum-likelihood model that fails to capture the full range of plausible geology. The adoption of modern deep learning methods has been limited by the lack of large 3D training datasets. We address this gap with \\textit{StructuralGeo}, a geological simulation engine that mimics eons of tectonic, magmatic, and sedimentary processes to generate a virtually limitless supply of realistic synthetic 3D lithological models. Using this dataset, we train both unconditional and conditional generative flow-matching models with a 3D attention U-Net architecture. The resulting foundation model can reconstruct multiple plausible 3D scenarios from surface topography and sparse borehole data, depicting structures such as layers, faults, folds, and dikes. By sampling many reconstructions from the same observations, we introduce a probabilistic framework for estimating the size and extent of subsurface features. While the realism of the output is bounded by the fidelity of the training data to true geology, this combination of simulation and generative AI functions offers a flexible prior for probabilistic modeling, regional fine-tuning, and use as an AI-based regularizer in traditional geophysical inversion workflows.",
+    "pdf_url": "https://arxiv.org/pdf/2506.11164v3",
+    "published": "2025-06-11"
+  },
+  "1912.10246v3": {
+    "title": "Geology of symmetric grounds",
+    "authors": [
+      "Toshimichi Usuba"
+    ],
+    "summary": "Let us say that a model of $\\mathsf{ZF}$ is a symmetric ground if $V$ is a symmetric extension of the model. In this paper, we investigate set-theoretic geology of symmetric grounds. Under a certain assumption, we show that all symmetric grounds of $V$ are uniformly definable. We also show that if $\\mathsf{AC}$ is forceable over $V$, then the symmetric grounds are downward directed.",
+    "pdf_url": "https://arxiv.org/pdf/1912.10246v3",
+    "published": "2019-12-21"
+  },
+  "2404.15433v1": {
+    "title": "Exoplanet Geology: What can we learn from current and future observations?",
+    "authors": [
+      "Bradford J. Foley"
+    ],
+    "summary": "Nearly 30 years after the discovery of the first exoplanet around a main sequence star, thousands of planets have now been confirmed. These discoveries have completely revolutionized our understanding of planetary systems, revealing types of planets that do not exist in our solar system but are common in extrasolar systems, and a wide range of system architectures. Our solar system is clearly not the default for planetary systems. The community is now moving beyond basic characterization of exoplanets (mass, radius, and orbits) towards a deeper characterization of their atmospheres and even surfaces. With improved observational capabilities there is potential to now probe the geology of rocky exoplanets; this raises the possibility of an analogous revolution in our understanding of rocky planet evolution. However, characterizing the geology or geological processes occurring on rocky exoplanets is a major challenge, even with next generation telescopes. This chapter reviews what we may be able to accomplish with these efforts in the near-term and long-term. In the near-term, the James Webb Space Telescope (JWST) is revealing which rocky planets lose versus retain their atmospheres. This chapter discusses the implications of such discoveries, including how even planets with no or minimal atmospheres can still provide constraints on surface geology and long-term geological evolution. Longer-term possibilities are then reviewed, including whether the hypothesis of climate stabilization by the carbonate-silicate cycle can be tested by next generation telescopes. New modeling strategies sweeping through ranges of possibly evolutionary scenarios will be needed to use the current and future observations to constrain rocky exoplanet geology and evolution.",
+    "pdf_url": "https://arxiv.org/pdf/2404.15433v1",
+    "published": "2024-04-23"
+  },
+  "1802.03065v3": {
+    "title": "Generating Realistic Geology Conditioned on Physical Measurements with Generative Adversarial Networks",
+    "authors": [
+      "Emilien Dupont",
+      "Tuanfeng Zhang",
+      "Peter Tilke",
+      "Lin Liang",
+      "William Bailey"
+    ],
+    "summary": "An important problem in geostatistics is to build models of the subsurface of the Earth given physical measurements at sparse spatial locations. Typically, this is done using spatial interpolation methods or by reproducing patterns from a reference image. However, these algorithms fail to produce realistic patterns and do not exhibit the wide range of uncertainty inherent in the prediction of geology. In this paper, we show how semantic inpainting with Generative Adversarial Networks can be used to generate varied realizations of geology which honor physical measurements while matching the expected geological patterns. In contrast to other algorithms, our method scales well with the number of data points and mimics a distribution of patterns as opposed to a single pattern or image. The generated conditional samples are state of the art.",
+    "pdf_url": "https://arxiv.org/pdf/1802.03065v3",
+    "published": "2018-02-08"
+  },
+  "1809.06688v1": {
+    "title": "Geology prediction based on operation data of TBM: comparison between deep neural network and statistical learning methods",
+    "authors": [
+      "Maolin Shi",
+      "Xueguan Song",
+      "Wei Sun"
+    ],
+    "summary": "Tunnel boring machine (TBM) is a complex engineering system widely used for tunnel construction. In view of the complicated construction environments, it is necessary to predict geology conditions prior to excavation. In recent years, massive operation data of TBM has been recorded, and mining these data can provide important references and useful information for designers and operators of TBM. In this work, a geology prediction approach is proposed based on deep neural network and operation data. It can provide relatively accurate geology prediction results ahead of the tunnel face compared with the other prediction models based on statistical learning methods. The application case study on a tunnel in China shows that the proposed approach can accurately estimate the geological conditions prior to excavation, especially for the short range ahead of training data. This work can be regarded as a good complement to the geophysical prospecting approach during the construction of tunnels, and also highlights the applicability and potential of deep neural networks for other data mining tasks of TBMs.",
+    "pdf_url": "https://arxiv.org/pdf/1809.06688v1",
+    "published": "2018-09-07"
+  }
+}
