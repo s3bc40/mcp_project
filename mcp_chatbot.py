@@ -1,14 +1,11 @@
 from dotenv import load_dotenv
 from anthropic import Anthropic
 from mcp import ClientSession, StdioServerParameters
-from mcp.client.stdio import stdio_client
+# from mcp.client.stdio import stdio_client
+from mcp.client.sse import sse_client
 from contextlib import AsyncExitStack
 import json
 import asyncio
-import nest_asyncio
-
-nest_asyncio.apply()
-
 load_dotenv()
 
 class MCP_ChatBot:
@@ -24,11 +21,10 @@ class MCP_ChatBot:
 
     async def connect_to_server(self, server_name, server_config):
         try:
-            server_params = StdioServerParameters(**server_config)
-            stdio_transport = await self.exit_stack.enter_async_context(
-                stdio_client(server_params)
+            sse_transport = await self.exit_stack.enter_async_context(
+                sse_client("http://localhost:8000/sse")
             )
-            read, write = stdio_transport
+            read, write = sse_transport 
             session = await self.exit_stack.enter_async_context(
                 ClientSession(read, write)
             )
